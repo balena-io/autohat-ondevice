@@ -1,7 +1,5 @@
 #!/bin/bash
 
-source venv/bin/activate
-
 python server.py &
 
 while true; do
